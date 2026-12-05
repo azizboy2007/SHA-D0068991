@@ -1896,6 +1896,246 @@
         "popular",
         "lukas"
       ]
+    },
+    {
+      "id": "popular_phoveus_ace",
+      "name": "Ace",
+      "hero": "Phoveus",
+      "image": "https:\/\/images8.alphacoders.com\/872\/thumb-1920-872837.jpg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/064ba4ee-mvbynylf-1-ywo5u-ace-x-phov.zip",
+      "backup_script": "https:\/\/github.com\/tin0521\/ff\/raw\/main\/phoveus_backup.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 127,
+      "tags": [
+        "popular",
+        "phoveus"
+      ]
+    },
+    {
+      "id": "popular_badang_jotaro_black",
+      "name": "Jotaro Black",
+      "hero": "Badang",
+      "image": "https:\/\/wallpapercat.com\/w\/full\/1\/1\/2\/813045-3840x2160-desktop-4k-jotaro-kujo-wallpaper-photo.jpg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/9899bec1-mvjpizdz-1-rp8l3-badang-jotaro.zip",
+      "backup_script": "https:\/\/github.com\/azizboy2007\/KAIZERUSDSKTOP2026\/raw\/main\/F17%20Nolan%20X%20Kento%20Nanami.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 128,
+      "tags": [
+        "popular",
+        "badang"
+      ]
+    },
+    {
+      "id": "popular_argus_denji",
+      "name": "Denji",
+      "hero": "Argus",
+      "image": "https:\/\/wallpapers.com\/images\/hd\/all-anime-chainsaw-man-denji-bcum1oc88t5mw92t.jpg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/c323f92a-mvbyocxz-1-i3q9g-argus-denji.zip",
+      "backup_script": "https:\/\/github.com\/azizboy2007\/KAIZERUSDSKTOP2026\/raw\/main\/F3%20ARGUS%20X%20TOJI%20V2.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 129,
+      "tags": [
+        "popular",
+        "argus"
+      ]
+    },
+    {
+      "id": "popular_argus_asta",
+      "name": "Asta",
+      "hero": "Argus",
+      "image": "https:\/\/static0.cbrimages.com\/wordpress\/wp-content\/uploads\/2025\/12\/black-clover-season-2-new-anime-with-asta-holding-a-sword-and-grinning.jpg?w=1600&h=1200&fit=crop",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/853d18ed-mvbyowug-1-ecly3-argus-x-asta.zip",
+      "backup_script": "https:\/\/github.com\/azizboy2007\/KAIZERUSDSKTOP2026\/raw\/main\/F3%20ARGUS%20X%20TOJI%20V2.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 130,
+      "tags": [
+        "popular",
+        "argus"
+      ]
+    },
+    {
+      "id": "popular_argus_guts",
+      "name": "Guts",
+      "hero": "Argus",
+      "image": "https:\/\/i.pinimg.com\/736x\/d9\/ca\/67\/d9ca679e5874fabb2cba91437c767a66.jpg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/6d5f6bdf-mvbyoltn-1-wa9et-argus-guts.zip",
+      "backup_script": "https:\/\/github.com\/azizboy2007\/KAIZERUSDSKTOP2026\/raw\/main\/F3%20ARGUS%20X%20TOJI%20V2.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 131,
+      "tags": [
+        "popular",
+        "argus"
+      ]
+    },
+    {
+      "id": "popular_argus_ken_kaneki",
+      "name": "Ken Kaneki",
+      "hero": "Argus",
+      "image": "https:\/\/images7.alphacoders.com\/565\/565455.jpg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/e26f0841-mwcyegnn-1-aov6y-argus-ken-kaniki.zip",
+      "backup_script": "https:\/\/github.com\/azizboy2007\/KAIZERUSDSKTOP2026\/raw\/main\/F3%20ARGUS%20X%20TOJI%20V2.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 132,
+      "tags": [
+        "popular",
+        "argus"
+      ]
+    },
+    {
+      "id": "popular_argus_orochimaru",
+      "name": "Orochimaru",
+      "hero": "Argus",
+      "image": "https:\/\/getwallpapers.com\/wallpaper\/full\/6\/1\/d\/1140699-orochimaru-wallpapers-3840x2160-for-4k.jpg",
+      "script": "https:\/\/raw.githubusercontent.com\/missnapokita\/bisaya\/main\/sauce\/file\/2026\/Nov\/argus%20orutsimaru.zip",
+      "backup_script": "https:\/\/github.com\/azizboy2007\/KAIZERUSDSKTOP2026\/raw\/main\/F3%20ARGUS%20X%20TOJI%20V2.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 133,
+      "tags": [
+        "popular",
+        "argus"
+      ]
+    },
+    {
+      "id": "popular_alucard_roger",
+      "name": "Roger",
+      "hero": "Alucard",
+      "image": "https:\/\/images7.alphacoders.com\/132\/1323417.jpeg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/47eb3733-mvbyo844-1-w0uc3-alu-roger.zip",
+      "backup_script": "https:\/\/github.com\/missnapokita\/june-2024\/raw\/main\/alucard%20backup.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 134,
+      "tags": [
+        "popular",
+        "alucard"
+      ]
+    },
+    {
+      "id": "popular_popol_and_kupa_ted_lutz",
+      "name": "Ted Lutz",
+      "hero": "Popol & Kupa",
+      "image": "https:\/\/pbs.twimg.com\/amplify_video_thumb\/1922713264217022464\/img\/2bm5ub3gyXvb4Q0p?format=webp&name=medium",
+      "script": "https:\/\/raw.githubusercontent.com\/missnapokita\/bisaya\/main\/sauce\/file\/2026\/sep\/anime\/popol%20x%20subway.zip",
+      "backup_script": "https:\/\/gpxcczvqsvngetixmlrx.supabase.co\/storage\/v1\/object\/public\/Marksman\/\/popol%20backup.zip",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 135,
+      "tags": [
+        "popular",
+        "popol_and_kupa"
+      ]
+    },
+    {
+      "id": "popular_fanny_spiderman",
+      "name": "Spiderman",
+      "hero": "Fanny",
+      "image": "https:\/\/m.media-amazon.com\/images\/M\/MV5BN2FhZmNhMTUtMWJkNy00NTUzLTk1ZjQtOGM5YjYxNTZjOTlkXkEyXkFqcGc@._V1_QL75_UY281_CR0,0,500,281_.jpg",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/142960f3-mvbyp4o4-1-sozrs-fanny-spider.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 136,
+      "tags": [
+        "popular",
+        "fanny"
+      ]
+    },
+    {
+      "id": "popular_lancelot_zenitsu",
+      "name": "Zenitsu",
+      "hero": "Lancelot",
+      "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcS6RX4ihD0lN0iaBoRb0nkT0JqopBNB3Cr2DBfLt1q7QFoqjwDrxM2jWM0&s=10",
+      "script": "https:\/\/raw.githubusercontent.com\/missnapokita\/bisaya\/main\/sauce\/file\/2026\/sep\/anime\/lance%20zenitsu.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 137,
+      "tags": [
+        "popular",
+        "lancelot"
+      ]
+    },
+    {
+      "id": "popular_granger_kaito_kid",
+      "name": "Kaito Kid",
+      "hero": "Granger",
+      "image": "https:\/\/c4.wallpaperflare.com\/wallpaper\/24\/576\/1019\/detective-conan-magic-kaito-kaito-kid-cape-wallpaper-preview.jpg",
+      "script": "https:\/\/raw.githubusercontent.com\/missnapokita\/bisaya\/main\/sauce\/file\/2026\/sep\/granger%20kaito.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 138,
+      "tags": [
+        "popular",
+        "granger"
+      ]
+    },
+    {
+      "id": "popular_suyou_yuuta",
+      "name": "Yuuta",
+      "hero": "Suyou",
+      "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcRvKGEjRby544ltz5VdmgrNWb1qRnULg-kGcX3YARLDiq2gIfgDOysNv40&s=10",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/7b046b4e-mvbypj2d-1-5fnef-suyou-yuta.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 139,
+      "tags": [
+        "popular",
+        "suyou"
+      ]
+    },
+    {
+      "id": "popular_lukas_madara",
+      "name": "Madara",
+      "hero": "Lukas",
+      "image": "https:\/\/www.desktophut.com\/images\/1716137143.webp",
+      "script": "https:\/\/raw.githubusercontent.com\/missnapokita\/bisaya\/main\/sauce\/file\/2026\/Nov\/lukas%20madara.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 140,
+      "tags": [
+        "popular",
+        "lukas"
+      ]
+    },
+    {
+      "id": "popular_valir_deidara",
+      "name": "Deidara",
+      "hero": "Valir",
+      "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcT1Bk8g2SQy0ePa1Sm9wQKYIdq4AQKe0ZF9UEyOAmoQP86tTCzhBxq5EuM&s=10",
+      "script": "https:\/\/raw.githubusercontent.com\/missnapokita\/bisaya\/main\/sauce\/file\/2026\/Nov\/valir%20dadira.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 141,
+      "tags": [
+        "popular",
+        "valir"
+      ]
+    },
+    {
+      "id": "popular_x_borg_pain",
+      "name": "Pain",
+      "hero": "X-Borg",
+      "image": "https:\/\/images8.alphacoders.com\/820\/thumb-1920-820039.png",
+      "script": "https:\/\/github.com\/missnapokita\/bisaya\/releases\/download\/ghfu-mobile-files-v1\/3e0a5d3e-mwcyoioq-1-ld0fr-xb-x-pain.zip",
+      "backup_script": "",
+      "enabled": true,
+      "featured": false,
+      "sort_order": 142,
+      "tags": [
+        "popular",
+        "x_borg"
+      ]
     }
   ]
 }
